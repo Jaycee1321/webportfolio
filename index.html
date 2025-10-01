@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>capstone1</title>
+
+	<!-- Bootstrap CSS -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+	<!-- External CSS -->
+	<link rel="stylesheet" type="text/css" href="./index.css">
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+</head>
+<body>
+
+	<!-- Navbar -->
+	<nav class="navbar navbar-light navbar-expand-lg bg-body-tertiary px-5">
+	    <div class="container-fluid">
+	        <a class="navbar-brand" href="#" id="logo">JAYCEE</a>
+	        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+	                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+	            <span class="navbar-toggler-icon"></span>
+	        </button>
+	        
+	        <div class="collapse navbar-collapse" id="navbarNav">
+	            <ul class="navbar-nav ms-auto">
+	                <li class="nav-item"><a class="nav-link" href="#landing">Home</a></li>
+	                
+	                <!-- Dropdown for Projects -->
+	                <li class="nav-item dropdown">
+	                    <a class="nav-link dropdown-toggle" href="#projects" id="navProjectdrop" role="button" 
+	                       data-bs-toggle="dropdown" aria-expanded="false">
+	                        My Projects
+	                    </a>
+	                    <ul class="dropdown-menu" aria-labelledby="navProjectdrop">
+	                        <li><a class="dropdown-item" href="#">E-commerce API Documentation</a></li>
+	                        <li><a class="dropdown-item" href="#">Course Booking API Documentation</a></li>
+	                        <li><a class="dropdown-item" href="#">Course Booking App</a></li>
+	                        <li><a class="dropdown-item" href="#">E-commerce App</a></li>
+	                        <li><a class="dropdown-item" href="#">Airline Booking System Mockup</a></li>
+	                        <li><a class="dropdown-item" href="#">Airline Booking System Prototype</a></li>
+	                    </ul>
+	                </li>
+	                
+	                <li class="nav-item"><a class="nav-link" href="#tools">Tools</a></li>
+	                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+	            </ul>
+	        </div>
+	    </div>
+	</nav>
+
+
+	<!-- Landing -->
+	<section id="landing">
+	  <div class="container-fluid p-5">
+	    <div class="row my-5 align-items-center">
+	      
+	      <!-- Left: Text -->
+	      <div class="col-md-6 px-5">
+	        <h1 id="title">Jaycee Lavaro</h1>
+	        <p>Full Stack Web Developer</p>
+	        <p>
+	          Hallo! I’m a full-stack developer and digital artist with a love for pixel design. 
+	          I enjoy building projects where creativity meets logic — writing clean, functional code 
+	          while adding artistic touches that make my work stand out. Whether it’s developing applications 
+	          or crafting digital art, I always look for ways to turn ideas into something both useful 
+	          and visually engaging.
+	        </p>
+	      </div>
+
+	      <!-- Right: Image -->
+	      <div class="col-md-5 text-center">
+	        <img src="./images/landing pic.png" alt="Jaycee Lavaro" class="img-fluid rounded">
+	      </div>
+
+	    </div>
+	  </div>
+	</section>
+
+
+	<!-- Projects -->
+	<section id="projects" class="py-5">
+	  <div class="container">
+	    <h2 class="text-center mb-5">My Projects</h2>
+	    <div class="row g-4">
+	      
+	      <!-- Project Card -->
+	      <div class="col-md-4">
+	        <div class="project-card">
+	          <img src="./images/e-com api.webp" alt="E-commerce API Documentation">
+	          <div class="project-content">
+	            <h3>E-commerce API Documentation</h3>
+	            <p class="short-desc">API docs for a sample e-commerce platform.</p>
+	            <p class="long-desc">Detailed documentation covering endpoints for authentication, product management, and checkout workflow for a scalable e-commerce system.</p>
+	          </div>
+	        </div>
+	      </div>
+
+	      <!-- Project Card -->
+	      <div class="col-md-4">
+	        <div class="project-card">
+	          <img src="./images/e-book api.webp" alt="Course Booking API Documentation">
+	          <div class="project-content">
+	            <h3>Course Booking API Documentation</h3>
+	            <p class="short-desc">Docs for a course booking API.</p>
+	            <p class="long-desc">Comprehensive documentation for endpoints handling course creation, enrollment, and scheduling, ensuring clarity for developers integrating the system.</p>
+	          </div>
+	        </div>
+	      </div>
+
+	      <!-- Project Card -->
+	      <div class="col-md-4">
+	        <div class="project-card">
+	          <img src="./images/e-book app.png" alt="Course Booking App">
+	          <div class="project-content">
+	            <h3>Course Booking App</h3>
+	            <p class="short-desc">Web app for booking online courses.</p>
+	            <p class="long-desc">An intuitive booking system where users can browse, enroll, and manage online courses. Built with a responsive UI and secure backend APIs.</p>
+	          </div>
+	        </div>
+	      </div>
+
+	      <!-- Project Card -->
+	      <div class="col-md-4">
+	        <div class="project-card">
+	          <img src="./images/e-com app.webp" alt="E-commerce App">
+	          <div class="project-content">
+	            <h3>E-commerce App</h3>
+	            <p class="short-desc">Sample online shopping app.</p>
+	            <p class="long-desc">A demo e-commerce application with product listings, shopping cart, and secure checkout flow. Designed to showcase frontend and backend integration.</p>
+	          </div>
+	        </div>
+	      </div>
+
+	      <!-- Project Card -->
+	      <div class="col-md-4">
+	        <div class="project-card">
+	          <img src="./images/airline mockup.png" alt="Airline Booking System Mockup">
+	          <div class="project-content">
+	            <h3>Airline Booking System Mockup</h3>
+	            <p class="short-desc">UI design for flight booking.</p>
+	            <p class="long-desc">A static design mockup visualizing the flow of searching flights, selecting seats, and booking tickets. Focused on clean UI and user experience.</p>
+	          </div>
+	        </div>
+	      </div>
+
+	      <!-- Project Card -->
+	      <div class="col-md-4">
+	        <div class="project-card">
+	          <img src="./images/airline prototype.webp" alt="Airline Booking System Prototype">
+	          <div class="project-content">
+	            <h3>Airline Booking System Prototype</h3>
+	            <p class="short-desc">Prototype of a flight booking app.</p>
+	            <p class="long-desc">A functional prototype showcasing user journey for searching flights, selecting seats, and completing bookings, with mock data and design system.</p>
+	          </div>
+	        </div>
+	      </div>
+
+	    </div>
+	  </div>
+	</section>
+
+	<!-- Tools Section -->
+	<section id="tools" class="py-5">
+	  <div class="container text-center">
+	    <h2 class="mb-5">Tools I Use</h2>
+	    <div class="row g-5">
+	      
+	      <!-- Frontend -->
+	      <div class="col-md-4">
+	        <h3 class="tools-category">Frontend</h3>
+	        <div class="tools-grid">
+	          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" class="tool-logo">
+	          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" class="tool-logo">
+	          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS" class="tool-logo">
+	          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" class="tool-logo">
+	        </div>
+	      </div>
+
+	      <!-- Backend -->
+	      <div class="col-md-4">
+	        <h3 class="tools-category">Backend</h3>
+	        <div class="tools-grid">
+	          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="tool-logo">
+	          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" class="tool-logo">
+	          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" class="tool-logo">
+	          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="tool-logo">
+	        </div>
+	      </div>
+
+	      <!-- Other Tools -->
+	      <div class="col-md-4">
+	        <h3 class="tools-category">Other Tools</h3>
+	        <div class="tools-grid">
+	          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt="Canva" class="tool-logo">
+	          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git Bash" class="tool-logo">
+	          <img src="./images/sublimelogo.jpg" alt="Sublime" class="tool-logo">
+	          <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" class="tool-logo">
+	        </div>
+	      </div>
+
+	    </div>
+	  </div>
+	</section>
+
+	<!-- Contact Section -->
+	<section id="contact" class="py-5">
+	  <div class="container-fluid">
+	    <div class="row">
+	      
+	      <!-- Left Side: Google Maps -->
+	      <div class="col-md-6 p-0">
+	        <iframe 
+	          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387190.2799182848!2d-74.2598756872381!3d40.69767006386565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQxJzUxLjYiTiA3NMKwMTUnMjkuNyJX!5e0!3m2!1sen!2sus!4v1636592377723!5m2!1sen!2sus" 
+	          width="100%" 
+	          height="100%" 
+	          style="border:0;" 
+	          allowfullscreen="" 
+	          loading="lazy">
+	        </iframe>
+	      </div>
+	      
+	      <!-- Right Side: Contact Form -->
+	      <div class="col-md-6 d-flex flex-column justify-content-center p-5 bg-light">
+	        <h2 class="mb-4">Contact Me</h2>
+	        <form>
+	          <div class="mb-3">
+	            <label for="name" class="form-label">Name</label>
+	            <input type="text" class="form-control" id="name" placeholder="Enter your name">
+	          </div>
+	          <div class="mb-3">
+	            <label for="email" class="form-label">Email</label>
+	            <input type="email" class="form-control" id="email" placeholder="Enter your email">
+	          </div>
+	          <div class="mb-3">
+	            <label for="message" class="form-label">Message</label>
+	            <textarea class="form-control" id="message" rows="4" placeholder="Write your message"></textarea>
+	          </div>
+	          <button type="submit" class="btn btn-dark">Send</button>
+	        </form>
+
+	        <!-- Social Icons -->
+	        <div class="mt-4 d-flex gap-3">
+	          <!-- LinkedIn -->
+	          <a href="https://www.linkedin.com" target="_blank">
+	            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" 
+	                 alt="LinkedIn" width="40" height="40">
+	          </a>
+	          <!-- GitHub -->
+	          <a href="https://github.com" target="_blank">
+	            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" 
+	                 alt="GitHub" width="40" height="40">
+	          </a>
+	          <!-- GitLab -->
+	          <a href="https://gitlab.com" target="_blank">
+	            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" 
+	                 alt="GitLab" width="40" height="40">
+	          </a>
+	        </div>
+	      </div>
+	      
+	    </div>
+	  </div>
+	</section>
+
+	<!-- Footer -->
+	<footer>
+		<p>Jaycee Lavaro</p>
+		<p>Full Stack Web Developer</p>
+		<p>© 2025 | All rights reserved.</p>
+	</footer>
+
+
+
+	<!-- Bootstrap JS -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
